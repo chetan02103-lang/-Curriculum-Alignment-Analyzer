@@ -755,6 +755,48 @@
     "arbeitnow": 569,
     "remotive": 14
    }
+  },
+  {
+   "date": "2026-12-07",
+   "n": 566,
+   "posted_from": "2026-11-08",
+   "posted_to": "2026-12-07",
+   "skills": {
+    "AWS": 46,
+    "Algorithms": 15,
+    "CI/CD": 55,
+    "Cloud Computing": 40,
+    "Computer Networks": 0,
+    "Cybersecurity": 20,
+    "Data Engineering": 27,
+    "Data Structures": 6,
+    "Deep Learning": 12,
+    "Docker": 31,
+    "Generative AI": 30,
+    "Git": 45,
+    "JavaScript": 24,
+    "Kubernetes": 43,
+    "LLMs": 40,
+    "Linux": 35,
+    "MLOps": 7,
+    "Machine Learning": 51,
+    "Microservices": 19,
+    "MongoDB": 10,
+    "Node.js": 7,
+    "Operating Systems": 11,
+    "PostgreSQL": 19,
+    "Power BI": 6,
+    "Python": 74,
+    "REST APIs": 8,
+    "React": 25,
+    "SQL": 49,
+    "Tableau": 8,
+    "TypeScript": 29
+   },
+   "sources": {
+    "arbeitnow": 552,
+    "remotive": 14
+   }
   }
  ],
  "version": 1
